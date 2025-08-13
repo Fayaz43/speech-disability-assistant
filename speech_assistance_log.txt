@@ -1,0 +1,6 @@
+[08-13 12:20] Text-to-Speech: Hello Darling -> Spoken aloud
+[08-13 12:21] Quick Phrase: Hello, how are you? -> Spoken aloud
+[08-13 12:21] Practice: Hello Bellano -> Hello Bellano
+[08-13 12:22] Practice: Bellano Hello -> Bellano Hello
+[08-13 12:23] Speech-to-Text: HELLO VEGETA -> HELLO VEGETA
+[08-13 12:24] Speech-to-Text: HELLO KAKAROT -> HELLO KAKAROT
